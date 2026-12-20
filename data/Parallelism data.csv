@@ -1,0 +1,57 @@
+"Species","Sex","Dilution","Binding_percent","Relative_concentration"
+"Scotorepens sp.","Male",3,3.37,1
+"Scotorepens sp.","Male",9,7.22,0.333333333333333
+"Scotorepens sp.","Male",27,16.15,0.111111111111111
+"Scotorepens sp.","Male",81,29.19,0.037037037037037
+"Scotorepens sp.","Male",243,46.85,0.0123456790123457
+"Scotorepens sp.","Male",729,65.34,0.00411522633744856
+"Scotorepens sp.","Male",2187,78.29,0.00137174211248285
+"Scotorepens sp.","Male",6561,89.07,0.000457247370827618
+"Scotorepens sp.","Female",3,6.7,1
+"Scotorepens sp.","Female",9,12.19,0.333333333333333
+"Scotorepens sp.","Female",27,26.03,0.111111111111111
+"Scotorepens sp.","Female",81,44.18,0.037037037037037
+"Scotorepens sp.","Female",243,63.05,0.0123456790123457
+"Scotorepens sp.","Female",729,77.58,0.00411522633744856
+"Scotorepens sp.","Female",2187,87.79,0.00137174211248285
+"Scotorepens sp.","Female",6561,94.76,0.000457247370827618
+"Scotorepens orion","Male",3,3.33,1
+"Scotorepens orion","Male",9,6.93,0.333333333333333
+"Scotorepens orion","Male",27,19.48,0.111111111111111
+"Scotorepens orion","Male",81,33.68,0.037037037037037
+"Scotorepens orion","Male",243,53.25,0.0123456790123457
+"Scotorepens orion","Male",729,70.03,0.00411522633744856
+"Scotorepens orion","Male",2187,81.12,0.00137174211248285
+"Scotorepens orion","Male",6561,90.88,0.000457247370827618
+"Scotorepens orion","Female",3,4.66,1
+"Scotorepens orion","Female",9,8.41,0.333333333333333
+"Scotorepens orion","Female",27,20.54,0.111111111111111
+"Scotorepens orion","Female",81,37.18,0.037037037037037
+"Scotorepens orion","Female",243,55.38,0.0123456790123457
+"Scotorepens orion","Female",729,70.05,0.00411522633744856
+"Scotorepens orion","Female",2187,83.88,0.00137174211248285
+"Scotorepens orion","Female",6561,89.11,0.000457247370827618
+"Myotis macropus","Male",3,5.64,1
+"Myotis macropus","Male",9,7.99,0.333333333333333
+"Myotis macropus","Male",27,17.42,0.111111111111111
+"Myotis macropus","Male",81,30.66,0.037037037037037
+"Myotis macropus","Male",243,47.06,0.0123456790123457
+"Myotis macropus","Male",729,65.84,0.00411522633744856
+"Myotis macropus","Male",2187,79.29,0.00137174211248285
+"Myotis macropus","Male",6561,87.67,0.000457247370827618
+"Myotis macropus","Female",3,5.81,1
+"Myotis macropus","Female",9,8.77,0.333333333333333
+"Myotis macropus","Female",27,17.77,0.111111111111111
+"Myotis macropus","Female",81,32.82,0.037037037037037
+"Myotis macropus","Female",243,49.25,0.0123456790123457
+"Myotis macropus","Female",729,65.72,0.00411522633744856
+"Myotis macropus","Female",2187,76.85,0.00137174211248285
+"Myotis macropus","Female",6561,85.88,0.000457247370827618
+"Standards","Standards",,16.59,1
+"Standards","Standards",,30.89,0.319123020706456
+"Standards","Standards",,50.05,0.105359317904994
+"Standards","Standards",,67.79,0.03836784409257
+"Standards","Standards",,82.89,0.0121802679658953
+"Standards","Standards",,92.11,0.00365408038976858
+"Standards","Standards",,98.34,0.000913520097442144
+"Standards","Standards",,95.88,0.00152253349573691

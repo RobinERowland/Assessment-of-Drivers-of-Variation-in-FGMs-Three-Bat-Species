@@ -1,0 +1,311 @@
+BatID,Species,Sex,Age,Reproductive_state,Roost,Capture_date,Body_mass_g,Forearm_mm,BCI,Bat_flies,Bat_mites,Sample_age_min,Sample_weight_g,FGM_ng_per_g
+20,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,8.5,33,0.26,1,0,30,0.0133,1372.180451
+21,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,8,33,0.24,4,0,37,0.0109,538.9908257
+22,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,7.8,33,0.24,0,0,40,0.0112,2047.991071
+23,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,8.2,34,0.24,0,0,46,0.013,96.15384615
+25,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,11.8,37,0.32,0,0,48,0.0131,1836.832061
+26,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,8.6,34,0.25,0,0,48,0.0126,10272.81746
+29,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,8.6,33,0.26,0,0,44,0.0249,933.7349398
+30,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,9,34,0.26,2,0,45,0.0259,294.4015444
+37,Scotorepens sp.,Female,Adult,Lactating,Beerburrum,30/11/2023,7.4,33,0.22,0,0,136,0.0089,2591.292135
+28,Scotorepens sp.,Male,Adult,Testes regressed,Beerburrum,30/11/2023,7.4,32,0.23,0,0,90,0.0093,658.6021505
+67,Scotorepens sp.,Female,Subadult,Teats undeveloped,Camp Mountain,7/12/2023,7.45,34,0.22,0,0,71,0.0255,1147.058824
+68,Scotorepens sp.,Female,Adult,Lactating,Camp Mountain,7/12/2023,7.9,32,0.25,0,0,71,0.027,726.8518519
+69,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain,7/12/2023,8.8,32,0.28,0,1,73,0.0252,367.0634921
+70,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain,7/12/2023,8.8,33,0.27,0,0,81,0.0269,799.2565056
+73,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain,7/12/2023,8.4,33,0.25,0,0,77,0.0265,358.490566
+74,Scotorepens sp.,Female,Adult,Lactating,Camp Mountain,7/12/2023,10,36,0.28,0,0,81,0.0237,200.4219409
+75,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain,7/12/2023,8.5,34,0.25,0,0,49,0.0255,700.9803922
+97,Scotorepens sp.,Female,Adult,Post-lactating,Rocky Creek,14/12/2023,7.6,33,0.23,2,0,47,0.0116,1535.560345
+98,Scotorepens sp.,Female,Adult,Post-lactating,Rocky Creek,14/12/2023,7.6,34,0.22,0,0,57,0.0082,213.4146341
+100,Scotorepens sp.,Female,Adult,Post-lactating,Rocky Creek,14/12/2023,7.8,34,0.23,0,0,130,0.0129,2790.697674
+63,Scotorepens sp.,Male,Subadult,Testes not enlarged,Rocky Creek,14/12/2023,5.1,29,0.18,0,2,51,0.0125,1585
+64,Scotorepens sp.,Male,Subadult,Testes not enlarged,Rocky Creek,14/12/2023,5.4,29,0.19,0,1,37,0.0045,1555.555556
+65,Scotorepens sp.,Male,Subadult,Testes not enlarged,Rocky Creek,14/12/2023,5.7,28.5,0.2,5,10,68,0.0069,389.4927536
+104,Scotorepens sp.,Male,Adult,Testes regressed,Rocky Creek,14/12/2023,7,33,0.21,0,0,90,0.0097,296.3917526
+115,Scotorepens sp.,Male,Subadult,Testes not enlarged,Rocky Creek,14/12/2023,5.6,30,0.19,4,0,87,0.0245,678.5714286
+139,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,4/02/2024,10.6,39,0.27,0,0,58,0.0262,997.1374046
+140,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,4/02/2024,10.2,40,0.26,4,0,55,0.0259,646.7181467
+152,Myotis macropus,Female,Adult,Lactating,Pullenvale,11/02/2024,10.5,39.2,0.27,4,0,33,0.0071,1263.204225
+154,Myotis macropus,Female,Adult,Lactating,Pullenvale,11/02/2024,9,38.5,0.23,4,0,35,0.012,432.2916667
+156,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,11/02/2024,9.3,39.2,0.24,3,0,43,0.0115,271.7391304
+157,Myotis macropus,Male,Adult,Testes not enlarged,Pullenvale,11/02/2024,10.6,38.8,0.27,0,0,45,0.0244,179.3032787
+158,Myotis macropus,Female,Adult,Lactating,Pullenvale,11/02/2024,13,38.6,0.34,8,0,51,0.0136,744.4852941
+161,Myotis macropus,Male,Adult,Testes enlarged,Pullenvale,11/02/2024,10.3,39,0.26,1,0,58,0.0113,1460.176991
+164,Myotis macropus,Female,Adult,Teats undeveloped,Bellemere,12/02/2024,10.2,38,0.27,6,0,9,0.0132,492.4242424
+165,Myotis macropus,Male,Adult,Testes not enlarged,Bellemere,12/02/2024,10.8,39,0.28,5,0,16,0.0125,215
+166,Myotis macropus,Male,Adult,Testes not enlarged,Bellemere,12/02/2024,10.2,38,0.27,6,2,31,0.0256,224.609375
+173,Myotis macropus,Female,Adult,Lactating,Bellemere,12/02/2024,10.4,39.5,0.26,8,0,57,0.0258,1661.821705
+177,Myotis macropus,Male,Adult,Testes not enlarged,Bellemere,12/02/2024,10.2,39,0.26,1,0,70,0.0109,642.2018349
+178,Myotis macropus,Male,Adult,Testes not enlarged,Bellemere,12/02/2024,10.2,38.5,0.26,6,0,75,0.012,1645.833333
+180,Myotis macropus,Male,Adult,Testes not enlarged,Mt Mee,15/02/2024,9.8,40,0.25,3,0,27,0.026,288.4615385
+223,Myotis macropus,Female,Adult,Teats regressed,Upper Brookfield,17/02/2024,9.2,38,0.24,5,0,22,0.0266,173.8721805
+224,Myotis macropus,Female,Adult,Lactating,Upper Brookfield,17/02/2024,10.2,40,0.26,3,0,33,0.0111,157.6576577
+226,Myotis macropus,Female,Adult,Lactating,Upper Brookfield,17/02/2024,9,40,0.23,2,0,40,0.0135,3648.148148
+227,Myotis macropus,Male,Adult,Testes not enlarged,Upper Brookfield,17/02/2024,9.2,39,0.24,4,0,47,0.0075,1387.5
+237,Myotis macropus,Female,Subadult,Teats undeveloped,Kholo,18/02/2024,11.2,41,0.27,4,0,5,0.0132,482.9545455
+239,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,18/02/2024,10.5,41.5,0.25,3,0,27,0.0123,66.05691057
+243,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,18/02/2024,11,39,0.28,6,0,44,0.0122,215.1639344
+247,Myotis macropus,Female,Adult,Lactating,Kholo,18/02/2024,11.6,39.9,0.29,1,0,57,0.0086,3416.860465
+248,Myotis macropus,Female,Adult,Teats regressed,Kholo,18/02/2024,11.8,41,0.29,1,0,57,0.0125,390
+249,Myotis macropus,Female,Adult,Lactating,Kholo,18/02/2024,10.4,40.4,0.26,6,0,63,0.011,789.7727273
+260,Myotis macropus,Female,Adult,Lactating,Kholo,18/02/2024,10.4,41,0.25,2,0,88,0.0136,4880.514706
+256,Myotis macropus,Female,Subadult,Teats undeveloped,Kholo,18/02/2024,7,31.6,0.22,2,0,81,0.0131,591.6030534
+284,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/02/2024,9.8,40.5,0.24,0,0,12,0.0113,199.1150442
+285,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/02/2024,10.2,39,0.26,1,0,34,0.0235,202.1276596
+286,Myotis macropus,Female,Adult,Teats undeveloped,Wamuran,22/02/2024,10.8,40,0.27,0,0,41,0.0127,349.4094488
+291,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/02/2024,10,39,0.26,2,0,53,0.0115,320.6521739
+336,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,25/02/2024,10.42,39.6,0.26,0,5,25,0.0261,383.1417625
+340,Myotis macropus,Female,Adult,Lactating,Samford Valley,25/02/2024,11.38,42,0.27,0,1,45,0.0262,386.4503817
+345,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,25/02/2024,9.82,38.4,0.26,0,0,60,0.0238,446.4285714
+348,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,25/02/2024,10.11,41,0.25,0,2,67,0.0091,1829.67033
+350,Myotis macropus,Female,Adult,Post-lactating,Samford Valley,25/02/2024,10.59,40,0.26,0,4,73,0.0252,1130.952381
+435,Myotis macropus,Female,Adult,Teats undeveloped,Ridgewood,6/03/2024,10.4,39.4,0.26,0,5,14,0.0233,177.0386266
+436,Myotis macropus,Female,Adult,Teats undeveloped,Ridgewood,6/03/2024,10.5,40,0.26,0,1,20,0.0261,215.5172414
+438,Myotis macropus,Male,Adult,Testes not enlarged,Ridgewood,6/03/2024,8.8,38.1,0.23,1,1,32,0.0123,309.9593496
+1500,Myotis macropus,Female,Adult,Teats undeveloped,Pine Mountain,8/05/2024,10.81,39.7,0.27,1,1,15,0.0127,462.5984252
+1501,Myotis macropus,Female,Adult,Teats regressed,Pine Mountain,8/05/2024,10,39.5,0.25,0,0,31,0.012,630.2083333
+1502,Myotis macropus,Female,Adult,Post-lactating,Pine Mountain,8/05/2024,10.47,40.2,0.26,3,0,39,0.0138,534.4202899
+1503,Myotis macropus,Female,Adult,Teats regressed,Pine Mountain,8/05/2024,10.14,40,0.25,1,1,45,0.0129,402.1317829
+1504,Myotis macropus,Female,Adult,Post-lactating,Pine Mountain,8/05/2024,10.46,41.8,0.25,2,1,51,0.0108,688.6574074
+505,Myotis macropus,Female,Adult,Teats undeveloped,Ridgewood,4/07/2024,9.22,40,0.23,1,0,54,0.0265,1797.169811
+514,Myotis macropus,Male,Subadult,Testes not enlarged,Kholo,7/07/2024,9.39,38.5,0.24,2,0,47,0.0264,260.4166667
+509,Myotis macropus,Female,Adult,Post-lactating,Kholo,7/07/2024,9.57,40,0.24,6,0,26,0.0133,1292.293233
+510,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,7/07/2024,9.85,41,0.24,1,2,29,0.0129,353.6821705
+511,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,7/07/2024,9.48,39,0.24,2,0,32,0.0261,526.8199234
+513,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,7/07/2024,10.34,41,0.25,3,0,43,0.0133,1052.631579
+516,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,7/07/2024,10.91,42,0.26,3,1,55,0.0128,678.7109375
+517,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,7/07/2024,11.47,41,0.28,1,2,57,0.0245,147.9591837
+518,Myotis macropus,Female,Adult,Teats regressed,Kholo,7/07/2024,10,40,0.25,2,1,60,0.0243,144.0329218
+460,Myotis macropus,Female,Adult,Teats regressed,Mt Mee,8/07/2024,10.63,39,0.27,3,0,14,0.0134,946.8283582
+461,Myotis macropus,Male,Adult,Testes not enlarged,Mt Mee,8/07/2024,10.85,37,0.29,1,0,27,0.0246,376.0162602
+463,Myotis macropus,Male,Adult,Testes enlarged,Mt Mee,8/07/2024,12.93,39.5,0.33,0,0,0,0.0246,574.1869919
+465,Myotis macropus,Male,Adult,Testes enlarged,Bellemere,9/07/2024,9.91,38.6,0.26,0,0,15,0.0259,275.0965251
+466,Myotis macropus,Male,Adult,Testes enlarged,Bellemere,9/07/2024,9.75,40,0.24,4,0,17,0.0255,534.3137255
+467,Myotis macropus,Male,Adult,Testes enlarged,Bellemere,9/07/2024,9.88,38.5,0.26,0,0,24,0.0261,253.8314176
+468,Myotis macropus,Male,Adult,Testes enlarged,Bellemere,9/07/2024,9.63,37.4,0.26,1,0,27,0.0261,1149.425287
+470,Myotis macropus,Male,Adult,Testes enlarged,Bellemere,9/07/2024,9.8,38.2,0.26,1,2,32,0.0263,313.6882129
+475,Myotis macropus,Female,Adult,Teats regressed,Ringtail,10/07/2024,9.93,40,0.25,2,0,37,0.0132,823.8636364
+476,Myotis macropus,Female,Adult,Teats regressed,Ringtail,10/07/2024,10,38.4,0.26,0,0,40,0.0269,236.9888476
+478,Myotis macropus,Male,Adult,Testes enlarged,Ringtail,10/07/2024,8.94,38.5,0.23,1,0,42,0.0263,589.3536122
+541,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,15/07/2024,9.85,39.1,0.25,6,0,16,0.0247,263.1578947
+542,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,15/07/2024,9.27,40.6,0.23,3,0,21,0.0243,339.5061728
+543,Myotis macropus,Male,Adult,Testes enlarged,Whiteside,15/07/2024,10.19,39.1,0.26,2,0,24,0.0242,284.0909091
+545,Myotis macropus,Female,Adult,Teats regressed,Whiteside,15/07/2024,10.44,39.9,0.26,0,0,31,0.0258,130.8139535
+546,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,15/07/2024,10.21,40.2,0.25,2,0,34,0.0264,402.4621212
+547,Myotis macropus,Female,Adult,Teats regressed,Whiteside,15/07/2024,10.29,38.9,0.26,4,1,37,0.0257,612.8404669
+550,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,15/07/2024,10.37,40.5,0.26,2,0,47,0.0235,478.7234043
+552,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,15/07/2024,10.49,40.1,0.26,1,0,52,0.0256,371.09375
+556,Myotis macropus,Female,Adult,Teats regressed,Upper Brookfield,18/07/2024,10.75,40.9,0.26,1,0,48,0.0132,449.8106061
+558,Myotis macropus,Male,Adult,Testes enlarged,Upper Brookfield,18/07/2024,10.51,39.5,0.27,1,1,60,0.0105,892.8571429
+592,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,29/07/2024,9.1,39.8,0.23,2,3,26,0.025,940
+593,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,29/07/2024,9.58,40.7,0.24,0,0,37,0.0264,804.9242424
+596,Myotis macropus,Male,Adult,Testes regressed,Samford Valley,29/07/2024,9.67,40.9,0.24,1,0,48,0.0247,622.4696356
+597,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,29/07/2024,8.76,39.8,0.22,0,0,51,0.0232,581.8965517
+598,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,29/07/2024,8.74,39.4,0.22,3,1,54,0.0128,1064.453125
+599,Myotis macropus,Male,Adult,Testes enlarged,Samford Valley,29/07/2024,9.08,39.9,0.23,3,0,58,0.0259,1930.501931
+601,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,29/07/2024,9.64,40.3,0.24,0,0,64,0.0246,1092.479675
+603,Myotis macropus,Male,Adult,Testes enlarged,Samford Valley,29/07/2024,9.5,37.4,0.25,3,1,72,0.0255,1215.686275
+605,Myotis macropus,Male,Adult,Testes regressed,Samford Valley,29/07/2024,9.22,38.9,0.24,1,0,82,0.0246,1737.804878
+606,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,31/07/2024,9.45,39.2,0.24,1,3,16,0.024,250
+607,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,31/07/2024,9.79,38.5,0.25,1,1,23,0.0259,472.972973
+608,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,31/07/2024,10,38.7,0.26,1,0,29,0.0266,300.7518797
+609,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,31/07/2024,9.64,38.3,0.25,1,0,30,0.0247,647.7732794
+610,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,31/07/2024,9.77,38.8,0.25,2,0,36,0.0258,678.2945736
+611,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,31/07/2024,9.45,38.5,0.25,2,0,41,0.026,1514.423077
+613,Myotis macropus,Male,Adult,Testes not enlarged,Pullenvale,31/07/2024,8.82,37.4,0.24,1,0,51,0.0269,436.802974
+614,Myotis macropus,Male,Adult,Testes enlarged,Pullenvale,31/07/2024,9.46,39,0.24,1,1,60,0.0131,601.1450382
+647,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,9.88,39.3,0.25,1,1,33,0.025,165
+648,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,10.11,40.5,0.25,1,0,35,0.0249,195.7831325
+649,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,9.53,39.9,0.24,0,0,37,0.025,230
+650,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,11.18,39.6,0.28,0,0,40,0.0253,232.2134387
+651,Myotis macropus,Female,Adult,Teats undeveloped,Wamuran,3/08/2024,9.39,40.6,0.23,0,3,43,0.024,328.125
+652,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,9.85,38.6,0.26,1,0,63,0.0246,401.4227642
+654,Myotis macropus,Female,Adult,Teats regressed,Wamuran,3/08/2024,10.2,41.4,0.25,3,1,68,0.0122,712.0901639
+655,Myotis macropus,Female,Adult,Teats regressed,Wamuran,3/08/2024,10,42.2,0.24,1,0,46,0.0247,1138.663968
+658,Myotis macropus,Female,Adult,Teats regressed,Wamuran,3/08/2024,8.85,39.1,0.23,0,0,49,0.0261,1058.429119
+659,Myotis macropus,Female,Adult,Teats regressed,Wamuran,3/08/2024,9.51,39.7,0.24,0,0,49,0.0099,468.1818182
+662,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,9.6,38.9,0.25,1,0,52,0.0257,564.2023346
+663,Myotis macropus,Male,Adult,Testes regressed,Wamuran,3/08/2024,10,40.5,0.25,0,0,53,0.0255,784.3137255
+685,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,10.2,33.3,0.31,0,0,42,0.0252,873.015873
+687,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,9.17,33.3,0.28,0,0,44,0.0128,971.6796875
+688,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,9.77,35.9,0.27,0,0,46,0.0105,4601.190476
+689,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,8.58,33.8,0.25,0,0,0,0.0115,2494.565217
+690,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,9.07,32.7,0.28,1,0,49,0.0064,5625
+692,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,9.17,33.2,0.28,1,0,51,0.0253,1047.43083
+696,Scotorepens sp.,Female,Adult,Pregnant,Clarkes Road,3/10/2024,9.35,34.8,0.27,0,0,61,0.0128,5317.382813
+693,Scotorepens sp.,Male,Adult,Testes regressed,Clarkes Road,3/10/2024,7.15,31.9,0.22,1,0,58,0.0267,2317.41573
+694,Scotorepens sp.,Male,Adult,Testes regressed,Clarkes Road,3/10/2024,7.21,31.9,0.23,0,0,60,0.0132,378.7878788
+700,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,18/11/2024,11.65,36.7,0.32,2,1,17,0.0085,8588.235294
+701,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,18/11/2024,12.24,39.3,0.31,0,2,35,0.0121,8894.628099
+707,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,18/11/2024,11.74,38.5,0.3,0,0,33,0.0084,12872.02381
+712,Scotorepens orion,Male,Adult,Testes regressed,Glasshouse Club,18/11/2024,7.66,35.1,0.22,0,0,38,0.0082,5564.02439
+722,Scotorepens sp.,Female,Adult,Lactating,Driers Road,19/11/2024,7.78,34.5,0.23,0,0,20,0.0056,3470.982143
+724,Scotorepens sp.,Female,Adult,Lactating,Driers Road,19/11/2024,8.36,32.6,0.26,1,0,27,0.0014,2142.857143
+726,Scotorepens sp.,Female,Adult,Lactating,Driers Road,19/11/2024,9.23,33.5,0.28,0,0,49,0.0096,273.4375
+728,Scotorepens sp.,Female,Adult,Lactating,Driers Road,19/11/2024,8.83,33,0.27,1,0,55,0.0224,206.4732143
+729,Scotorepens sp.,Female,Adult,Lactating,Driers Road,19/11/2024,8.15,33.8,0.24,0,0,58,0.0122,143.442623
+721,Scotorepens sp.,Male,Subadult,Testes not enlarged,Driers Road,19/11/2024,5.84,29,0.2,1,0,18,0.0107,356.3084112
+725,Scotorepens sp.,Male,Adult,Testes regressed,Driers Road,19/11/2024,9.1,31.7,0.29,0,0,39,0.026,117.7884615
+735,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,11.9,39.4,0.3,0,0,72,0.0118,16212.92373
+743,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,11.23,38.6,0.29,5,10,87,0.025,855
+738,Scotorepens orion,Male,Adult,Testes regressed,Tablelands Road,25/11/2024,10.49,36,0.29,2,10,38,0.0043,5130.813953
+741,Scotorepens orion,Male,Adult,Testes regressed,Tablelands Road,25/11/2024,10.13,36,0.28,0,0,85,0.0049,1084.183673
+629,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,11.07,39.5,0.28,7,0,13,0.0138,9501.811594
+731,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,12.26,39.2,0.31,5,0,47,0.003,15583.33333
+736,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,10.83,36.6,0.3,2,0,68,0.0136,10684.74265
+737,Scotorepens orion,Female,Adult,Lactating,Tablelands Road,25/11/2024,12,38.9,0.31,3,0,72,0.0082,7195.121951
+742,Scotorepens orion,Female,Adult,Teats undeveloped,Tablelands Road,25/11/2024,11.29,36.9,0.31,2,0,88,0.0075,683.3333333
+745,Scotorepens orion,Male,Adult,Testes regressed,Tablelands Road,25/11/2024,11.9,37,0.32,4,0,90,0.0266,3129.699248
+754,Scotorepens sp.,Female,Adult,Post-lactating,Old Gympie Road,27/11/2024,7.2,32,0.23,0,0,25,0.0084,2596.72619
+755,Scotorepens sp.,Female,Adult,Post-lactating,Old Gympie Road,27/11/2024,9.77,34.5,0.28,0,0,28,0.0124,987.9032258
+756,Scotorepens sp.,Female,Adult,Post-lactating,Old Gympie Road,27/11/2024,7.61,33,0.23,0,0,31,0.0256,3242.1875
+757,Scotorepens sp.,Female,Adult,Post-lactating,Old Gympie Road,27/11/2024,7.64,32.5,0.24,0,0,32,0.0123,1295.731707
+758,Scotorepens sp.,Male,Adult,Testes regressed,Old Gympie Road,27/11/2024,7.14,32,0.22,0,0,33,0.0128,117.1875
+759,Scotorepens sp.,Male,Adult,Testes regressed,Old Gympie Road,27/11/2024,7.32,31.5,0.23,0,0,28,0.0129,271.3178295
+775,Scotorepens orion,Female,Adult,Lactating,Palmwoods,6/12/2024,12.95,39.4,0.33,2,0,35,0.0132,1321.022727
+778,Scotorepens orion,Female,Subadult,Teats undeveloped,Palmwoods,6/12/2024,9.46,36.6,0.26,1,6,48,0.0095,9375
+779,Scotorepens orion,Female,Adult,Lactating,Palmwoods,6/12/2024,12.4,38.2,0.32,1,6,50,0.006,1718.75
+800,Scotorepens orion,Male,Subadult,Testes not enlarged,Palmwoods,6/12/2024,9.16,35,0.26,0,5,54,0.0071,8926.056338
+802,Scotorepens orion,Male,Subadult,Testes not enlarged,Palmwoods,6/12/2024,8.77,34.7,0.25,0,20,60,0.0022,18835.22727
+809,Scotorepens sp.,Female,Subadult,Teats undeveloped,Clarkes Road,11/12/2024,7.2,33.5,0.21,0,4,25,0.0081,563.2716049
+807,Scotorepens sp.,Male,Subadult,Testes not enlarged,Clarkes Road,11/12/2024,6.69,32.3,0.21,3,0,75,0.009,701.3888889
+810,Scotorepens sp.,Male,Subadult,Testes not enlarged,Clarkes Road,11/12/2024,6.41,30.7,0.21,1,0,30,0.0058,560.3448276
+816,Scotorepens sp.,Male,Subadult,Testes not enlarged,Clarkes Road,11/12/2024,7.15,31.2,0.23,0,2,45,0.0088,426.1363636
+820,Scotorepens sp.,Male,Subadult,Testes not enlarged,Clarkes Road,11/12/2024,5.72,31.1,0.18,6,2,55,0.0021,922.6190476
+832,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,8.54,33.6,0.25,1,5,28,0.0118,513.7711864
+833,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,8.59,34.6,0.25,0,0,0,0.0129,218.0232558
+834,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,7.8,32.8,0.24,2,2,43,0.0052,612.9807692
+835,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,7.45,32.9,0.23,2,2,42,0.005,562.5
+836,Scotorepens sp.,Female,Subadult,Teats undeveloped,Camp Mountain BB,21/12/2024,7.93,34.5,0.23,3,4,37,0.0088,674.7159091
+839,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,8,33.8,0.24,2,1,32,0.026,182.6923077
+840,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,7.74,33.2,0.23,0,0,37,0.0076,1060.855263
+841,Scotorepens sp.,Female,Adult,Post-lactating,Camp Mountain BB,21/12/2024,8.26,34.8,0.24,0,2,43,0.0096,572.9166667
+844,Scotorepens sp.,Female,Adult,Post-lactating,Pineview Dr,8/01/2025,8.89,32.9,0.27,0,0,21,0.0047,252.6595745
+845,Scotorepens sp.,Female,Adult,Teats regressed,Pineview Dr,8/01/2025,8.42,34,0.25,1,2,25,0.0095,157.8947368
+846,Scotorepens sp.,Female,Adult,Teats regressed,Pineview Dr,8/01/2025,8.28,34.8,0.24,0,8,29,0.0125,465
+848,Scotorepens sp.,Female,Subadult,Teats undeveloped,Pineview Dr,8/01/2025,7.35,33.3,0.22,0,0,36,0.0066,189.3939394
+849,Scotorepens sp.,Female,Subadult,Teats undeveloped,Pineview Dr,8/01/2025,7.93,34.3,0.23,0,0,40,0.0048,442.7083333
+842,Scotorepens sp.,Male,Subadult,Testes not enlarged,Pineview Dr,8/01/2025,6.73,32.1,0.21,0,0,10,0.0033,340.9090909
+847,Scotorepens sp.,Male,Subadult,Testes not enlarged,Pineview Dr,8/01/2025,7.43,31.7,0.23,1,0,33,0.0056,747.7678571
+851,Scotorepens sp.,Male,Subadult,Testes not enlarged,Pineview Dr,8/01/2025,7,32.3,0.22,0,0,47,0.0037,2618.243243
+854,Scotorepens sp.,Male,Subadult,Testes not enlarged,Pineview Dr,8/01/2025,6.65,32.1,0.21,0,0,55,0.0108,462.962963
+871,Myotis macropus,Male,Adult,Testes not enlarged,Upper Brookfield,1/02/2025,9.73,38.4,0.25,0,2,27,0.0269,1054.832714
+873,Myotis macropus,Female,Adult,Lactating,Upper Brookfield,1/02/2025,10.3,38.2,0.27,1,0,17,0.0122,389.3442623
+874,Myotis macropus,Male,Adult,Testes not enlarged,Upper Brookfield,1/02/2025,10.59,39.1,0.27,0,0,20,0.01,103.5
+875,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,2/02/2025,10.68,38.1,0.28,0,1,18,0.0257,43.77431907
+877,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,2/02/2025,10.96,39.1,0.28,0,3,30,0.0125,165
+878,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,2/02/2025,9.27,38.8,0.24,0,0,37,0.0254,132.8740157
+880,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,2/02/2025,11,39.5,0.28,0,1,44,0.0259,135.1351351
+2882,Myotis macropus,Female,Adult,Lactating,Bellemere,3/02/2025,10.24,40,0.26,0,0,26,0.0089,1724.157303
+2883,Myotis macropus,Female,Adult,Teats undeveloped,Bellemere,3/02/2025,11.13,40.4,0.28,0,0,28,0.0089,632.0224719
+2885,Myotis macropus,Female,Adult,Teats undeveloped,Bellemere,3/02/2025,9.9,39.5,0.25,0,0,33,0.0127,236.2204724
+2887,Myotis macropus,Female,Adult,Lactating,Bellemere,3/02/2025,9.9,39.4,0.25,2,0,49,0.0125,755
+2888,Myotis macropus,Female,Adult,Teats undeveloped,Bellemere,3/02/2025,10,40.3,0.25,0,0,54,0.0129,755.8139535
+2890,Myotis macropus,Male,Adult,Testes not enlarged,Bellemere,3/02/2025,10.17,39,0.26,0,1,65,0.0127,108.2677165
+2892,Myotis macropus,Female,Adult,Lactating,Bellemere,3/02/2025,14.2,39.5,0.36,1,1,71,0.0106,1191.037736
+891,Myotis macropus,Male,Adult,Testes not enlarged,Ridgewood,4/02/2025,9.5,37.8,0.25,3,1,43,0.0269,492.5650558
+892,Myotis macropus,Female,Adult,Teats undeveloped,Ridgewood,4/02/2025,9.35,37.8,0.25,2,0,47,0.0059,1297.669492
+893,Myotis macropus,Male,Adult,Testes not enlarged,Ridgewood,4/02/2025,9.23,37.8,0.24,4,0,50,0.0121,454.5454545
+895,Myotis macropus,Female,Adult,Post-lactating,Ridgewood,4/02/2025,10,39.5,0.25,1,2,24,0.0093,575.8064516
+896,Myotis macropus,Female,Adult,Post-lactating,Ridgewood,4/02/2025,10.11,38.2,0.26,1,1,30,0.0129,169.5736434
+897,Myotis macropus,Male,Adult,Testes not enlarged,Ridgewood,4/02/2025,9.4,37.6,0.25,0,0,33,0.0265,358.490566
+898,Myotis macropus,Female,Adult,Teats regressed,Ridgewood,4/02/2025,10.22,38.8,0.26,5,0,37,0.0122,163.9344262
+901,Myotis macropus,Female,Adult,Lactating,Ringtail,5/02/2025,13.94,39.3,0.35,1,0,25,0.0126,2802.579365
+903,Myotis macropus,Female,Adult,Lactating,Ringtail,5/02/2025,10.34,38.4,0.27,4,0,33,0.0261,1288.314176
+910,Myotis macropus,Female,Adult,Teats undeveloped,Ringtail,5/02/2025,10.67,40.4,0.26,5,0,46,0.0116,1206.896552
+911,Myotis macropus,Male,Adult,Testes not enlarged,Ringtail,5/02/2025,9.2,38,0.24,2,0,50,0.0125,675
+900,Myotis macropus,Male,Adult,Testes not enlarged,Ringtail,5/02/2025,9.85,38.2,0.26,1,0,21,0.0252,228.1746032
+913,Myotis macropus,Female,Adult,Post-lactating,Mt Mee,6/02/2025,11.62,40.5,0.29,1,0,15,0.0243,267.4897119
+914,Myotis macropus,Female,Adult,Teats undeveloped,Mt Mee,6/02/2025,9.83,39.5,0.25,1,0,18,0.0088,521.5909091
+915,Myotis macropus,Male,Adult,Testes not enlarged,Mt Mee,6/02/2025,9.87,37.7,0.26,6,0,21,0.026,937.5
+919,Myotis macropus,Male,Adult,Testes not enlarged,Mt Mee,6/02/2025,10.45,36.2,0.29,1,0,33,0.0127,620.0787402
+923,Myotis macropus,Female,Adult,Lactating,Mt Mee,6/02/2025,10.45,38.6,0.27,0,0,43,0.0132,482.9545455
+941,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,11/02/2025,9.84,39,0.25,0,0,37,0.0117,299.1452991
+942,Myotis macropus,Female,Adult,Lactating,Pullenvale,11/02/2025,10.29,38.4,0.27,1,0,41,0.0127,949.8031496
+947,Myotis macropus,Female,Adult,Lactating,Pullenvale,11/02/2025,12.07,38,0.32,1,0,61,0.0241,440.8713693
+949,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,11/02/2025,9.67,39,0.25,2,0,67,0.0263,1245.247148
+950,Myotis macropus,Male,Adult,Testes not enlarged,Pullenvale,11/02/2025,10.4,30.8,0.34,1,0,67,0.012,223.9583333
+951,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,11/02/2025,9.07,38.7,0.23,0,0,67,0.0123,691.0569106
+2011,Myotis macropus,Male,Subadult,Testes not enlarged,Whiteside,18/02/2025,7.8,36.1,0.22,6,0,38,0.0058,1185.344828
+2010,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,18/02/2025,11.58,39.1,0.3,3,0,35,0.0123,294.7154472
+2012,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,18/02/2025,10.6,39.2,0.27,5,0,40,0.0121,278.9256198
+2013,Myotis macropus,Female,Adult,Lactating,Whiteside,18/02/2025,11.62,39.7,0.29,3,0,43,0.0129,901.1627907
+2014,Myotis macropus,Female,Adult,Lactating,Whiteside,18/02/2025,12,39.4,0.3,3,1,45,0.0245,244.8979592
+2015,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,18/02/2025,10.1,38.3,0.26,2,0,50,0.0125,585
+2018,Myotis macropus,Female,Adult,Lactating,Whiteside,18/02/2025,11.35,40.1,0.28,1,0,59,0.0232,156.25
+2016,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,18/02/2025,9.57,39.2,0.24,3,0,53,0.0266,479.3233083
+2033,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,20/02/2025,10,39.4,0.25,3,9,20,0.0136,344.6691176
+2034,Myotis macropus,Female,Adult,Teats regressed,Kholo,20/02/2025,11.23,40.1,0.28,6,1,26,0.0087,134.4827586
+2036,Myotis macropus,Female,Adult,Lactating,Kholo,20/02/2025,12.22,40.2,0.3,4,0,33,0.027,208.3333333
+2039,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,20/02/2025,10.11,40.8,0.25,2,0,41,0.0124,1063.508065
+2040,Myotis macropus,Female,Adult,Post-lactating,Kholo,20/02/2025,11.3,41.6,0.27,0,1,43,0.0241,383.8174274
+2045,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,20/02/2025,10.19,38.7,0.26,5,0,55,0.01,778.5
+2046,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,20/02/2025,10.75,38.6,0.28,5,0,59,0.0118,720.3389831
+2047,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,20/02/2025,9.66,36.5,0.26,4,0,60,0.0109,1290.137615
+2049,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,20/02/2025,9.8,38.2,0.26,4,0,6,0.014,593.75
+2050,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,21/02/2025,9.86,39.5,0.25,6,0,24,0.0138,280.7971014
+2051,Myotis macropus,Female,Adult,Post-lactating,Samford Valley,21/02/2025,10.25,39.7,0.26,2,6,27,0.0255,171.5686275
+2052,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,21/02/2025,9.63,39.6,0.24,5,3,29,0.0112,111.6071429
+2053,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,21/02/2025,8.91,38.8,0.23,6,0,31,0.0123,198.1707317
+2054,Myotis macropus,Female,Adult,Lactating,Samford Valley,21/02/2025,10.2,39.6,0.26,0,2,34,0.0266,18.79699248
+2056,Myotis macropus,Female,Adult,Lactating,Samford Valley,21/02/2025,9.92,40.2,0.25,0,0,38,0.0127,196.8503937
+2063,Myotis macropus,Female,Adult,Lactating,Samford Valley,21/02/2025,10,39.4,0.25,2,4,55,0.027,305.5555556
+2062,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,21/02/2025,10,39.8,0.25,3,0,52,0.0087,139.6551724
+R114,Scotorepens orion,Female,Adult,Teats regressed,Sahara Road,4/04/2025,12.5,35.3,0.35,4,0,32,0.0028,3169.642857
+R115,Scotorepens orion,Female,Adult,Teats regressed,Sahara Road,4/04/2025,12,36,0.33,0,1,35,0.0081,4004.62963
+R113,Scotorepens orion,Male,Adult,Testes enlarged,Sahara Road,4/04/2025,12.5,35.75,0.35,1,0,28,0.0092,2323.369565
+1012,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,9.71,40.4,0.24,1,1,20,0.0261,129.3103448
+1014,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,7/07/2025,9.39,39,0.24,0,0,26,0.0255,284.3137255
+1015,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,10.38,39.6,0.26,0,4,30,0.0243,416.6666667
+1016,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,7/07/2025,9.51,39.8,0.24,1,1,33,0.0116,447.1982759
+1018,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,10.9,40.6,0.27,1,1,43,0.0255,274.5098039
+1019,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,10.87,40.9,0.27,0,1,44,0.0125,330
+1020,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,10.79,40,0.27,1,1,47,0.0267,669.4756554
+1022,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,10.15,41,0.25,1,1,52,0.0133,592.1052632
+1026,Myotis macropus,Male,Adult,Testes not enlarged,Samford Valley,7/07/2025,9.79,37.5,0.26,2,0,60,0.0247,652.8340081
+1027,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,7/07/2025,10.47,39.9,0.26,0,0,61,0.0259,530.8880309
+1028,Myotis macropus,Female,Adult,Teats undeveloped,Samford Valley,7/07/2025,9,40,0.23,1,0,65,0.0123,640.2439024
+1013,Myotis macropus,Female,Adult,Teats regressed,Samford Valley,7/07/2025,9.67,40,0.24,0,1,23,0.026,225.9615385
+1029,Myotis macropus,Female,Adult,Teats undeveloped,Ringtail,8/07/2025,10.68,38.4,0.28,1,0,5,0.0241,695.0207469
+1030,Myotis macropus,Female,Adult,Teats undeveloped,Ringtail,8/07/2025,9.85,38,0.26,1,0,12,0.0261,282.5670498
+1031,Myotis macropus,Male,Adult,Testes regressed,Ringtail,8/07/2025,9.53,40.1,0.24,2,0,22,0.0113,569.6902655
+1032,Myotis macropus,Female,Adult,Teats regressed,Ringtail,8/07/2025,10.41,40,0.26,3,0,26,0.0131,267.1755725
+1033,Myotis macropus,Female,Adult,Teats regressed,Ringtail,8/07/2025,10.95,39,0.28,0,0,33,0.0245,147.9591837
+1034,Myotis macropus,Male,Adult,Testes regressed,Ringtail,8/07/2025,9.12,38.7,0.24,1,0,36,0.0119,719.5378151
+1035,Myotis macropus,Female,Adult,Teats regressed,Ringtail,8/07/2025,9.7,39.9,0.24,1,0,37,0.0247,232.7935223
+1036,Myotis macropus,Male,Adult,Testes regressed,Ringtail,8/07/2025,9.51,38.8,0.25,1,0,40,0.0124,625
+1038,Myotis macropus,Male,Adult,Testes not enlarged,Ringtail,8/07/2025,9.21,39.4,0.23,2,0,47,0.0128,283.203125
+1040,Myotis macropus,Male,Adult,Testes not enlarged,Ringtail,8/07/2025,9.13,30.9,0.3,0,0,54,0.0253,869.5652174
+1041,Myotis macropus,Male,Adult,Testes not enlarged,Ringtail,8/07/2025,9.91,39.4,0.25,2,0,57,0.0243,1208.847737
+1042,Myotis macropus,Female,Adult,Teats regressed,Ringtail,8/07/2025,10.53,39.9,0.26,3,1,60,0.0135,532.4074074
+1043,Myotis macropus,Female,Adult,Teats regressed,Ringtail,8/07/2025,9.91,39.4,0.25,2,0,64,0.0248,564.516129
+1045,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,9/07/2025,9.7,38.9,0.25,3,0,22,0.0243,447.5308642
+1046,Myotis macropus,Female,Adult,Teats undeveloped,Whiteside,9/07/2025,9.9,40.5,0.24,1,0,26,0.0265,245.2830189
+1047,Myotis macropus,Female,Adult,Teats regressed,Whiteside,9/07/2025,10.2,39.6,0.26,1,0,29,0.0264,383.5227273
+1048,Myotis macropus,Female,Adult,Teats regressed,Whiteside,9/07/2025,10.46,39.9,0.26,0,0,33,0.0253,232.2134387
+1049,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,9/07/2025,9.88,37.6,0.26,1,0,35,0.0266,413.5338346
+1050,Myotis macropus,Male,Adult,Testes not enlarged,Whiteside,9/07/2025,10.24,36.8,0.28,1,0,41,0.025,415
+1063,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,12/07/2025,9.63,35.9,0.27,1,0,14,0.0252,1111.111111
+1064,Myotis macropus,Female,Adult,Teats regressed,Kholo,12/07/2025,10.61,40.1,0.26,2,0,21,0.024,729.1666667
+1066,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,12/07/2025,10.09,39.7,0.25,1,0,33,0.0258,600.7751938
+1067,Myotis macropus,Female,Adult,Teats undeveloped,Kholo,12/07/2025,11,41.3,0.27,3,3,38,0.0246,1387.195122
+1070,Myotis macropus,Male,Adult,Testes not enlarged,Kholo,12/07/2025,9.54,38.5,0.25,1,0,55,0.0263,969.581749
+1111,Myotis macropus,Male,Adult,Testes not enlarged,Ridgewood,21/07/2025,9.41,38.5,0.24,3,0,40,0.0241,503.1120332
+1113,Myotis macropus,Female,Adult,Teats regressed,Ridgewood,21/07/2025,9.5,38.6,0.25,2,0,47,0.0244,266.3934426
+1131,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/07/2025,8.89,38.1,0.23,1,0,42,0.0259,593.6293436
+1132,Myotis macropus,Female,Adult,Teats undeveloped,Wamuran,22/07/2025,9.35,39.9,0.23,0,0,45,0.0251,219.123506
+1133,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/07/2025,9.55,39.5,0.24,3,1,47,0.012,562.5
+1135,Myotis macropus,Female,Adult,Teats undeveloped,Wamuran,22/07/2025,8.8,39.2,0.22,0,1,58,0.0093,604.8387097
+1136,Myotis macropus,Male,Adult,Testes not enlarged,Wamuran,22/07/2025,8.44,39,0.22,0,0,61,0.0119,304.6218487
+1143,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,23/07/2025,9.67,38.4,0.25,0,0,27,0.0264,250.9469697
+1144,Myotis macropus,Female,Adult,Teats undeveloped,Pullenvale,23/07/2025,9.46,39.3,0.24,1,0,32,0.0254,374.015748
+1146,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,23/07/2025,9.3,38.4,0.24,1,0,37,0.0239,418.4100418
+1150,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,23/07/2025,9.4,38.7,0.24,0,2,55,0.0122,245.9016393
+1157,Myotis macropus,Female,Adult,Teats regressed,Pullenvale,23/07/2025,9.31,39.5,0.24,0,0,44,0.0098,633.6734694
+1187,Scotorepens sp.,Male,Adult,Testes regressed,Sahara Road,15/08/2025,6.43,31.8,0.2,0,0,57,0.0034,6102.941176
+2000,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,12/11/2025,11.2,37.3,0.3,0,0,35,0.0133,15277.25564
+2002,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,12/11/2025,11.58,37.4,0.31,0,0,57,0.0131,8959.923664
+2005,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,12/11/2025,11.7,39.4,0.3,2,0,86,0.0043,40639.53488
+2006,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,12/11/2025,10.74,38.8,0.28,0,0,88,0.008,10351.5625
+2007,Scotorepens orion,Female,Adult,Lactating,Glasshouse Club,12/11/2025,12.1,37.7,0.32,1,0,89,0.0084,14315.47619
