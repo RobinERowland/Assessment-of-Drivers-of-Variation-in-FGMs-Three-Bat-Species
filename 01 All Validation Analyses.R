@@ -1,14 +1,4 @@
 # ALL ASSAYS - TABLE 3 AND FIGURE S2: which assay best detected the response to capture?
-#
-# uses the 12 bats tested with all five assays (2 males and 2 females per species)
-#
-# there is one model for each group of bats, with time in hours since the first sample:
-#   anova()    asks: did fgm differ between hours?  (gives the F-value and df in the table)
-#   contrast() asks: which hours were different from the first sample?  (dunnett's test)
-#
-# (1 | BatID) tells the model that samples from the same bat belong together.
-# a "boundary (singular) fit" message means the bats in that group had very similar
-# average fgm. it is not an error.
 
 source("00 Load data.R")
 
@@ -44,12 +34,6 @@ fold %>%
 # ---- 3. table 3: models for each assay (12 bats) -------------------------------------
 cat("\n\n##### 3. table 3: models for each assay (12 bats) #####\n")
 
-# there are 30 groups (3 species x 2 sexes x 5 assays), so this uses a loop.
-# the loop runs the code between { and } once for each group:
-#   sp = the species, sx = the sex, a = the assay
-
-# this table starts empty. the loop adds each group's dunnett's test to the bottom,
-# so the results can be used for the asterisks in figure s2
 all_tests <- data.frame()
 
 for (sp in c("Myotis macropus", "Scotorepens orion", "Scotorepens sp.")) {
@@ -118,33 +102,36 @@ significant %>%
   as.data.frame() %>%
   print()
 
-# add the asterisks to the averages. hours that were not significant stay blank
-averages <- averages %>%
-  left_join(significant, by = c("Species", "Sex", "Assay", "hour")) %>%
-  mutate(asterisk = replace_na(asterisk, ""))
+# ---- 4. fold change for each species (results 3.1) ------------------------------------
 
-# put the assays in the same order as table 3
-averages <- averages %>% mutate(Assay = factor(Assay, levels = levels(fgm$Assay)))
+fold_4h %>%
+  group_by(Species) %>%
+  summarise(bats      = n(),
+            mean_fold = round(mean(fold_change), 2),
+            minimum   = round(min(fold_change), 2),
+            maximum   = round(max(fold_change), 2),
+            strongest_vs_weakest = round(max(fold_change) / min(fold_change), 1)) %>%
+  as.data.frame() %>%
+  print()
 
-# c) plot
-# position_dodge(0.3) moves females and males slightly apart so they do not overlap
-figureS2 <- ggplot(averages, aes(x = hour, y = mean, colour = Sex, group = Sex)) +
-  geom_errorbar(aes(ymin = mean - standard_error, ymax = mean + standard_error),
-                width = 0.25, position = position_dodge(0.3)) +
-  geom_line(linewidth = line_width, position = position_dodge(0.3)) +
-  geom_point(size = point_size, position = position_dodge(0.3)) +
-  geom_text(aes(y = mean + standard_error + 0.2, label = asterisk),
-            size = 7, position = position_dodge(0.3), show.legend = FALSE) +
-  facet_grid(Species ~ Assay) +
-  scale_colour_manual(values = sex_cols) +
-  scale_x_continuous(breaks = 0:5) +
-  labs(x = "Time (hours)",
-       y = "Log FGM concentration (mean ± SE, ng/g)") +
-  theme_classic(base_size = 11) +
-  text_sizes +
-  theme(legend.position = "bottom",
-        strip.text.y = element_text(face = "italic"),
-        panel.border = element_rect(colour = "black", fill = NA))
+# ---- 5. TABLE 4 fold change models ------------------------------------
+  source("00 Load data.R")
 
-print(figureS2)
-# ggsave("Figure S2.png", figureS2, width = 10, height = 8, dpi = 300)
+# BCI = body condition index of each bat (weight / forearm)
+bat_info <- read_csv("data/Validation bat body condition.csv", show_col_types = FALSE)
+bats     <- fold_4h %>% left_join(bat_info, by = "BatID")
+
+# myotis macropus
+myotis_model <- lm(fold_change ~ Sex + BCI, data = filter(bats, Species == "Myotis macropus"))
+print(drop1(myotis_model, test = "F"))
+print(df.residual(myotis_model))
+
+# scotorepens orion
+orion_model <- lm(fold_change ~ Sex + BCI, data = filter(bats, Species == "Scotorepens orion"))
+print(drop1(orion_model, test = "F"))
+print(df.residual(orion_model))
+
+# scotorepens sp.
+scsp_model <- lm(fold_change ~ Sex + BCI, data = filter(bats, Species == "Scotorepens sp."))
+print(drop1(scsp_model, test = "F"))
+print(df.residual(scsp_model))

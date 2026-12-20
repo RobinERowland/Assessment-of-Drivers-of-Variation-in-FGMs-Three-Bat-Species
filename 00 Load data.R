@@ -24,7 +24,7 @@ fgm <- fgm %>%
          Assay   = factor(Assay, levels = c("CJM006", "AA-Cortisol", "AA-Corticosterone",
                                             "UVM-50c", "UVM-69a")))
 
-# hour = hours since the bat's first sample, to the nearest hour.
+# hour = hours since the bat's first sample, rounded to the nearest hour.
 # the first sample is hour 0 (the baseline).
 fgm <- fgm %>%
   group_by(Assay, BatID) %>%
